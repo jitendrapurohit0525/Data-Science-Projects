@@ -1,0 +1,1 @@
+This project focuses on analyzing mobile phone specifications and predicting price ranges using Machine Learning. It involves data cleaning, exploratory data analysis, visualization, and model comparison to identify key factors influencing mobile phone prices. The goal is to help businesses make better pricing decisions and understand customer preferences.
